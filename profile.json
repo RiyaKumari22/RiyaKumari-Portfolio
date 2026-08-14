@@ -1,0 +1,10 @@
+{
+  "name": "Riya Kumari",
+  "role": "Software Engineer",
+  "intro": "Motivated and detail-oriented tech professional with hands-on experience in web development, digital project support, and online platform management. At FSR Global, I contribute to managing and enhancing the organization’s digital presence, working on website development, content updates, analytics, and learning platforms.",
+  "aboutTitle": "About Me",
+  "aboutImage": "/assets/abut.jpg",
+  "aboutText": "Software Developer turning ideas into scalable digital solutions. Builds and ships production applications end-to-end using React.js, TypeScript, Node.js, and the MERN stack, owning 4+ organizational web properties from concept to deployment. Also administers Learning Management Systems and manages end-to-end technical delivery for 200+ users globally, coordinating closely with internal teams and international partners.",
+  "profileImage": "/assets/profile.jpg",
+  "resume": "/assets/RiyaResume .pdf"
+}

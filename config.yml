@@ -1,0 +1,104 @@
+site_url: https://riya-kumari-portfolio.vercel.app
+backend:
+  name: github
+  # IMPORTANT: change this to your NEW GitHub repository, e.g. YOUR_USERNAME/YOUR_REPO
+  repo: RiyaKumari22/RiyaKumari-main
+  branch: main
+  base_url: https://riya-kumari-portfolio.vercel.app
+  auth_endpoint: api/auth
+  site_domain: riya-kumari.vercel.app
+media_folder: public/assets
+public_folder: /assets
+publish_mode: simple
+
+collections:
+  - name: profile
+    label: Home & About
+    files:
+      - label: Profile
+        name: profile
+        file: src/content/profile.json
+        fields:
+          - { label: Name, name: name, widget: string }
+          - { label: Role, name: role, widget: string }
+          - { label: Introduction, name: intro, widget: text }
+          - { label: About Heading, name: aboutTitle, widget: string }
+          - { label: About Image, name: aboutImage, widget: image, required: false }
+          - { label: About Text, name: aboutText, widget: text }
+          - { label: Profile Image, name: profileImage, widget: image, required: false }
+          - { label: Resume PDF, name: resume, widget: file, required: false }
+
+  - name: experience
+    label: Work Experience
+    files:
+      - label: Experience
+        name: experience
+        file: src/content/experience.json
+        fields:
+          - label: Experience Entries
+            name: items
+            widget: list
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Company, name: company, widget: string }
+              - { label: Duration, name: duration, widget: string }
+              - label: Description
+                name: description
+                widget: list
+                field: { label: Point, name: point, widget: string }
+
+  - name: projects
+    label: Projects
+    files:
+      - label: Projects
+        name: projects
+        file: src/content/projects.json
+        fields:
+          - label: Projects
+            name: items
+            widget: list
+            fields:
+              - { label: Project Name, name: title, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: Project Image, name: image, widget: image }
+              - { label: Project Link, name: link, widget: string }
+
+  - name: skills
+    label: Technical Skills
+    files:
+      - label: Skills
+        name: skills
+        file: src/content/skills.json
+        fields:
+          - label: Skill Categories
+            name: items
+            widget: list
+            fields:
+              - { label: Category, name: category, widget: string }
+              - { label: Skills, name: skills, widget: string }
+
+  - name: contact
+    label: Contact
+    files:
+      - label: Contact Information
+        name: contact
+        file: src/content/contact.json
+        fields:
+          - { label: Message, name: message, widget: text }
+          - { label: Email, name: email, widget: string }
+          - { label: Phone, name: phone, widget: string }
+          - { label: LinkedIn, name: linkedin, widget: string }
+          - { label: GitHub, name: github, widget: string }
+
+  - name: theme
+    label: Theme Settings
+    files:
+      - label: Theme
+        name: theme
+        file: src/content/theme.json
+        fields:
+          - { label: Background Color, name: backgroundColor, widget: color }
+          - { label: Secondary Color, name: secondaryColor, widget: color }
+          - { label: Text Color, name: textColor, widget: color }
+          - { label: Accent Color, name: accentColor, widget: color }
+          - { label: Font Family, name: fontFamily, widget: string }
